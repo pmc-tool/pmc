@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./.specify/scripts/bash/setup-plan.sh --json)",
+      "Bash(git fetch:*)",
+      "Bash(cd:*)",
+      "Bash(./.specify/scripts/bash/update-agent-context.sh:*)",
+      "Bash(cd /Users/nowshidalamsayem/Desktop/CLAUDE/pmc\\ seller/frontend && npm install:*)",
+      "Bash(cd /Users/nowshidalamsayem/Desktop/CLAUDE/pmc\\ seller/frontend && npm run build:*)",
+      "Bash(curl:*)",
+      "Bash(git remote add:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nfeat: Add PackMyCode seller landing page\n\nComplete implementation of the \"Become a Seller\" landing page for\nPackMyCode marketplace with all required sections:\n\n- Hero with value proposition and CTAs\n- Categories grid (6 product types)\n- Dual Earning model showcase\n- Benefits section (4 key benefits)\n- Fee structure (3 tiers with early seller offer)\n- How It Works (4-step process)\n- Job Alerts feature\n- Seller Tools overview\n- Success Snapshots placeholder\n- FAQ accordion (8 questions)\n- Final CTA section\n- Responsive Header with mobile menu\n- Footer with links\n\nTech stack: React 18, TypeScript, Tailwind CSS, Vite\nBuild size: ~248KB total\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
